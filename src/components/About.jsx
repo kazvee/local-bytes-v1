@@ -10,7 +10,7 @@ export default function About() {
                 <Col xs={12} md={10} lg={8} className='mx-auto'>
                     <Card className='h-100 border-double'>
                         <Card.Body>
-                            <Card.Title className='mb-3'>🍔 LocalBytes</Card.Title>
+                            <Card.Title className='mb-3'>🍔 Local Bytes</Card.Title>
                             <Card.Subtitle className='mb-3'>
                                 Personal Food Spot Tracker
                             </Card.Subtitle>

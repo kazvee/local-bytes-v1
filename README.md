@@ -2,7 +2,7 @@
 
 ## ⚠️ Project Status
 
-This is the original LocalBytes project. It is archived and no longer actively maintained.
+This is the original Local Bytes project. It is preserved as a v1 portfolio demo and is no longer actively developed.
 
 ✨ [LIVE DEMO](https://kazvee.github.io/local-bytes-v1) ✨
 

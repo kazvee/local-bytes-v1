@@ -19,7 +19,7 @@ function Footer({ onAboutClick, onPrivacyClick }) {
               <Nav.Link
                 className='text-light'
                 onClick={onAboutClick}
-                aria-label='About LocalBytes'
+                aria-label='About Local Bytes'
               >
                 ❔ About
               </Nav.Link>

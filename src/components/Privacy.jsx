@@ -12,7 +12,7 @@ export default function Privacy() {
                         <Card.Body>
                             <Card.Title className='mb-3'>Privacy Policy</Card.Title>
                             <Card.Subtitle className='mb-3'>
-                                LocalBytes Analytics
+                                Local Bytes Analytics
                             </Card.Subtitle>
                             <Card.Text className='mb-3'>
                                 We use anonymous, cookie-free analytics to improve the site.
