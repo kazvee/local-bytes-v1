@@ -1,12 +1,15 @@
-# Local Bytes 🍔
+# Local Bytes v1 🍔
 
 ## ⚠️ Project Status
 
-This project is no longer under active development and is not currently maintained.
+This is the original LocalBytes project. It is archived and no longer actively maintained.
 
-✨ [LIVE DEMO](https://kazvee.github.io/localbytes) ✨
+✨ [LIVE DEMO](https://kazvee.github.io/local-bytes-v1) ✨
 
 ## Description & Use Case
+
+The original Local Bytes experience.
+
 Local Bytes is a lightweight, responsive food discovery app. Search by dish or cuisine to discover recommended items across a variety of food spots, including restaurants, bakeries, grocery stores, and more!
 
 ## Screenshots

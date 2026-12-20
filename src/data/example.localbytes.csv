@@ -2,3 +2,14 @@ name,postcode,city,province,cuisine,mapUrl,websiteUrl,menuUrl,notes,recommended
 Crater Café,M00N,Sea of Tranquility,Luna,Lunar Bistro,https://map.of.the.moon,https://moon.moon.moon,https://moon.moon.moon/menu,,"Deep-fried Moon Cheese Curds
 Sea of Tranquili-Tea
 Freeze Dried Ice Cream"
+Red Dune Diner,M4RS,Olympus Mons,Mars,Martian Haute Cuisine,https://red-dune-diner.example.com/map,https://red-dune-diner.example.com,https://red-dune-diner.example.com/menu,,"Red Potato Hash Browns"
+The Cloud Canteen,V3NU5,Cloud City,Venus,Galactic Fusion,https://cloud-canteen.example.com/map,https://cloud-canteen.example.com,https://cloud-canteen.example.com/menu,,"Morning Star Melt"
+Saturn Snack Station,54TURN,Ring City,Saturn,Sharing Platters,https://saturn-snack-station.example.com/map,https://saturn-snack-station.example.com,https://saturn-snack-station.example.com/menu,,"Onion Rings"
+Mercury Market,M3RCURY,Caloris Basin,Mercury,Solar Street Food,https://mercury-market.example.com/map,https://mercury-market.example.com,https://mercury-market.example.com/menu,,"Moon Pie"
+Neptune Noodle Nook,N3P7 UN3,Deep Blue,Neptune,Pasta Specialties,https://neptune-noodle-nook.example.com/map,https://neptune-noodle-nook.example.com,https://neptune-noodle-nook.example.com/menu,,"Trident Tonkotsu
+Blue Storm Udon"
+Uranus Urban Eats,UR4NUS,Cloud Nine,Uranus,Sky Fusion,https://uranus-urban-eats.example.com/map,https://uranus-urban-eats.example.com,https://uranus-urban-eats.example.com/menu,,"Ice Giant Iced Latte"
+Pluto Planet Pantry,PLUTO,Heart of Pluto,Pluto,Outer Rim Snacks,https://pluto-planet-pantry.example.com/map,https://pluto-planet-pantry.example.com,https://pluto-planet-pantry.example.com/menu,"Small place, but worth the trip!","Pluto Potato Puffs
+Meteorite Mac and Cheese"
+The Solar Flare,5UN,Sunspot District,Sun,Grill & Bar,https://the-solar-flare.example.com/map,https://the-solar-flare.example.com,https://the-solar-flare.example.com/menu,"Well-lit patio seating!","Solar Flare Burger
+Sunspot Fries"
