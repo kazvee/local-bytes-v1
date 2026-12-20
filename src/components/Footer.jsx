@@ -33,7 +33,7 @@ function Footer({ onAboutClick, onPrivacyClick }) {
               </Nav.Link>
 
               <Nav.Link
-                href='https://github.com/kazvee/localbytes/#readme'
+                href='https://github.com/kazvee/local-bytes-v1/#readme'
                 className='text-light'
                 target='_blank'
                 rel='noopener noreferrer'

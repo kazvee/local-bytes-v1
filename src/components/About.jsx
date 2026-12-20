@@ -17,6 +17,9 @@ export default function About() {
                             <Card.Text className='mb-3'>
                                 Local Bytes is a tracker for food spots (including restaurants, bakeries, and grocery stores) that we've visited, helping us remember and rediscover dishes we've enjoyed.
 
+                                <Card.Text className='mb-3'>
+                                    <strong>Note:</strong> This version of Local Bytes is no longer actively maintained and is preserved for historical and reference purposes.
+                                </Card.Text>
                             </Card.Text>
                             <Card.Text className='mb-3'>
                                 Absence from the list just means I haven't been there yet! So far, I haven't found a place I wouldn't return to. 😋
